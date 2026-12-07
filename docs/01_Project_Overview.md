@@ -5,3 +5,4 @@
 - Project Objective: The main objective is to provide a simple and organized way to manage personal finances, monitor spending habits, calculate available balances, and track financial goals.
 - Application Type: Console-Based Application (CLI)
 - Programming Language: C Programming Language
+  
