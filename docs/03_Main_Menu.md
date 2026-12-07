@@ -12,3 +12,8 @@
 10. Budget Management
 11. Savings Goals
 12. Save & Exit
+
+## 4. Feature Specifications
+
+Detailed specifications for all 12 features are maintained
+in the `features/` directory.
