@@ -1,0 +1,11 @@
+# Compiled files
+*.exe
+*.o
+*.out
+
+# Debug files
+*.pdb
+*.ilk
+
+# VS Code workspace settings
+.vscode/
